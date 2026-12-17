@@ -61,4 +61,4 @@ CF-07: Afișarea ecranului de confirmare cu mesajul „Rezervare efectuată cu s
 
 Prototip Figma
 
-Link direct către prototipul interactiv: 
+Link direct către prototipul interactiv: https://www.figma.com/design/ycxaDC3INBzhZ5A7Y4YDaf/Rezervarea-pachetelor-turistice?node-id=0-1&p=f&t=TVffcb3YoGmlFsGG-0
